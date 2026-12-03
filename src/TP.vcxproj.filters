@@ -1,0 +1,185 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{4FC737F1-C7A5-4376-A066-2A32D752A2FF}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;c++;cppm;ixx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+    <Filter Include="Header Files">
+      <UniqueIdentifier>{93995380-89BD-4b04-88EB-625FBE52EBFB}</UniqueIdentifier>
+      <Extensions>h;hh;hpp;hxx;h++;hm;inl;inc;ipp;xsd</Extensions>
+    </Filter>
+    <Filter Include="Shader Source Files">
+      <UniqueIdentifier>{6e79003b-e1d3-45e1-a872-875f5748de59}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="VSCode Files">
+      <UniqueIdentifier>{2454d832-51d2-4081-bad2-591ba3680c60}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Header Files\ext">
+      <UniqueIdentifier>{bb270171-2520-400e-9a61-12c1b33692fb}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files\imgui">
+      <UniqueIdentifier>{45a5a826-0b36-44d3-abd2-c7b8d299f6aa}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="main.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="..\imgui\imgui_widgets.cpp">
+      <Filter>Source Files\imgui</Filter>
+    </ClCompile>
+    <ClCompile Include="..\imgui\imgui.cpp">
+      <Filter>Source Files\imgui</Filter>
+    </ClCompile>
+    <ClCompile Include="..\imgui\imgui_demo.cpp">
+      <Filter>Source Files\imgui</Filter>
+    </ClCompile>
+    <ClCompile Include="..\imgui\imgui_draw.cpp">
+      <Filter>Source Files\imgui</Filter>
+    </ClCompile>
+    <ClCompile Include="..\imgui\imgui_impl_opengl3.cpp">
+      <Filter>Source Files\imgui</Filter>
+    </ClCompile>
+    <ClCompile Include="..\imgui\imgui_tables.cpp">
+      <Filter>Source Files\imgui</Filter>
+    </ClCompile>
+    <ClCompile Include="object.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="shader.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="vp.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="fb.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="lights.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="particles.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="fs.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="wsim.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include=".vscode\settings.json">
+      <Filter>VSCode Files</Filter>
+    </None>
+    <None Include="README.md" />
+    <None Include="opaque.vertex.glsl">
+      <Filter>Shader Source Files</Filter>
+    </None>
+    <None Include="opaque.frag.glsl">
+      <Filter>Shader Source Files</Filter>
+    </None>
+    <None Include="fullscreen.vertex.glsl">
+      <Filter>Shader Source Files</Filter>
+    </None>
+    <None Include="debug.frag.glsl">
+      <Filter>Shader Source Files</Filter>
+    </None>
+    <None Include="lighting.frag.glsl">
+      <Filter>Shader Source Files</Filter>
+    </None>
+    <None Include="tonemap.frag.glsl">
+      <Filter>Shader Source Files</Filter>
+    </None>
+    <None Include="sky.glsl">
+      <Filter>Shader Source Files</Filter>
+    </None>
+    <None Include="sky.frag.glsl">
+      <Filter>Shader Source Files</Filter>
+    </None>
+    <None Include="noise.comp.glsl">
+      <Filter>Shader Source Files</Filter>
+    </None>
+    <None Include="bloom_up.frag.glsl">
+      <Filter>Shader Source Files</Filter>
+    </None>
+    <None Include="bloom_down.frag.glsl">
+      <Filter>Shader Source Files</Filter>
+    </None>
+    <None Include="cubemap_sky.frag.glsl">
+      <Filter>Shader Source Files</Filter>
+    </None>
+    <None Include="sh.comp.glsl">
+      <Filter>Shader Source Files</Filter>
+    </None>
+    <None Include="shadow.frag.glsl">
+      <Filter>Shader Source Files</Filter>
+    </None>
+    <None Include="godrays.frag.glsl">
+      <Filter>Shader Source Files</Filter>
+    </None>
+    <None Include="combine.frag.glsl">
+      <Filter>Shader Source Files</Filter>
+    </None>
+    <None Include="fxaa.frag.glsl">
+      <Filter>Shader Source Files</Filter>
+    </None>
+    <None Include="transparent.frag.glsl">
+      <Filter>Shader Source Files</Filter>
+    </None>
+    <None Include="transparent.vertex.glsl">
+      <Filter>Shader Source Files</Filter>
+    </None>
+    <None Include="particles.vertex.glsl">
+      <Filter>Shader Source Files</Filter>
+    </None>
+    <None Include="particles.frag.glsl">
+      <Filter>Shader Source Files</Filter>
+    </None>
+    <None Include="water.frag.glsl">
+      <Filter>Shader Source Files</Filter>
+    </None>
+    <None Include="wsim.comp.glsl">
+      <Filter>Shader Source Files</Filter>
+    </None>
+    <None Include="lighting.glsl">
+      <Filter>Shader Source Files</Filter>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="..\ext\OpenGLApplication.hpp">
+      <Filter>Header Files\ext</Filter>
+    </ClInclude>
+    <ClInclude Include="..\ext\sfml_utils.hpp">
+      <Filter>Header Files\ext</Filter>
+    </ClInclude>
+    <ClInclude Include="..\ext\utils.hpp">
+      <Filter>Header Files\ext</Filter>
+    </ClInclude>
+    <ClInclude Include="object.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="shader.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="vp.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="fb.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="lights.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="particles.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="fs.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="wsim.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+  </ItemGroup>
+</Project>
